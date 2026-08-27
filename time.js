@@ -20,7 +20,8 @@ function updateTime() {
   console.log(
     day + " | " + date + "/" + month + "/" + year +
     " | " + hours + ":" + minutes + ":" + seconds
-  );
+  )+InnerHtml;
+  
 }
 
 setInterval(updateTime, 1000);
