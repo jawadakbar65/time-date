@@ -18,9 +18,24 @@
             text-align:center;
             align-item:center;
             border:1px solid black;
-            border-radius:5px/6px;
-            background:lightblue;
+            border-top:1px solid blue;
+            border-radius:30%;
+            margin-left:10em;
+            background:white;
+            animation: spin 0.9s infinite;
         }
+        @keyframes spin{
+            0%{
+                transform:rotate(0deg);
+                transition:0.9s;
+            }
+            100%{
+                transform:rotate(360deg);
+                transition:0.9s;
+            }
+        }
+
+        
         h2{
             color:#fff;
             font-family:Georgia, 'Times New Roman', Times,serif;
